@@ -1,0 +1,12 @@
+C:\Users\1\OneDrive\Desktop\МДК.01.01\MessengerApiClient\MessengerApiClient\bin\Debug\net10.0\MessengerApiClient.deps.json
+C:\Users\1\OneDrive\Desktop\МДК.01.01\MessengerApiClient\MessengerApiClient\bin\Debug\net10.0\MessengerApiClient.dll
+C:\Users\1\OneDrive\Desktop\МДК.01.01\MessengerApiClient\MessengerApiClient\bin\Debug\net10.0\MessengerApiClient.pdb
+C:\Users\1\OneDrive\Desktop\МДК.01.01\MessengerApiClient\MessengerApiClient\obj\Debug\net10.0\MessengerApiClient.csproj.AssemblyReference.cache
+C:\Users\1\OneDrive\Desktop\МДК.01.01\MessengerApiClient\MessengerApiClient\obj\Debug\net10.0\MessengerApiClient.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\1\OneDrive\Desktop\МДК.01.01\MessengerApiClient\MessengerApiClient\obj\Debug\net10.0\MessengerApiClient.AssemblyInfoInputs.cache
+C:\Users\1\OneDrive\Desktop\МДК.01.01\MessengerApiClient\MessengerApiClient\obj\Debug\net10.0\MessengerApiClient.AssemblyInfo.cs
+C:\Users\1\OneDrive\Desktop\МДК.01.01\MessengerApiClient\MessengerApiClient\obj\Debug\net10.0\MessengerApiClient.csproj.CoreCompileInputs.cache
+C:\Users\1\OneDrive\Desktop\МДК.01.01\MessengerApiClient\MessengerApiClient\obj\Debug\net10.0\MessengerApiClient.dll
+C:\Users\1\OneDrive\Desktop\МДК.01.01\MessengerApiClient\MessengerApiClient\obj\Debug\net10.0\refint\MessengerApiClient.dll
+C:\Users\1\OneDrive\Desktop\МДК.01.01\MessengerApiClient\MessengerApiClient\obj\Debug\net10.0\MessengerApiClient.pdb
+C:\Users\1\OneDrive\Desktop\МДК.01.01\MessengerApiClient\MessengerApiClient\obj\Debug\net10.0\ref\MessengerApiClient.dll
